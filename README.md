@@ -1,2 +1,9 @@
-# webinar-ai-productivity-23azar-1405
-وبینار بهره‌وری با هوش مصنوعی | One-Page Studio
+# وبینار بهره‌وری با AI
+
+صفحه رویداد کامل با دعوت به ثبت‌نام، تاریخ و معرفی مدرس.
+
+فارسی RTL، وزیرمتن.
+
+https://beig-rules.github.io/webinar-ai-productivity-23azar-1405/
+
+برچسب: وبینار، رویداد، هوش مصنوعی، فارسی

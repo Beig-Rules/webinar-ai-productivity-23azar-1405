@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وبینار بهره‌وری با AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--text:#111;--accent:#000;} [data-theme=dark]{--bg:#0a0a0a;--text:#f5f5f5;--accent:#fff;}
+    body{font-family:Vazirmatn,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.8;}
+    .container{max-width:800px;margin:0 auto;padding:2rem;text-align:center;}
+    h1{font-size:2.8rem;}
+    .date{font-size:1.4rem;margin:1rem 0;}
+    .cta{background:var(--accent);color:var(--bg);padding:1rem 2.5rem;text-decoration:none;display:inline-block;margin:1rem;}
+    .toggle{position:absolute;top:1rem;left:1rem;border:1px solid var(--text);background:transparent;color:var(--text);padding:.5rem 1rem;cursor:pointer;}
+  </style>
+</head>
+<body>
+  <button class="toggle" onclick="toggleTheme()">تم/روشن</button>
+  <div class="container">
+    <h1>بهره‌وری ۱۰ برابر با هوش مصنوعی</h1>
+    <p class="date">شنبه ۲۵ آذر ۱۴۰۵ | ساعت ۲۰ به وقت تهران</p>
+    <p>یاد بگیرید چطور با ابزارهای AI فارسی، ساعت‌ها زمان ذخیره کنید و کیفیت کار را بالا ببرید.</p>
+    <a href="#register" class="cta">ثبت‌نام رایگان</a>
+    <section id="register" style="margin-top:3rem">
+      <h2>مدرس: علی رضایی</h2>
+      <p>۱۰ سال تجربه در بهره‌وری تیم‌های فنی.</p>
+      <a href="mailto:webinar@example.com" class="cta">ارسال ایمیل ثبت‌نام</a>
+    </section>
+  </div>
+  <script>
+    function toggleTheme(){document.body.dataset.theme=document.body.dataset.theme==='dark'?'':'dark';localStorage.theme=document.body.dataset.theme;}
+    if(localStorage.theme==='dark')document.body.dataset.theme='dark';
+  </script>
+</body>
+</html>
